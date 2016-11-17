@@ -1,3 +1,3 @@
 Welcome to the gcos wiki!
 
-Reference document [[More_readme.pdf]]
+Reference the pdf file in the repository for high level information and example commands.
