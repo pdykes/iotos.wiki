@@ -1,7 +1,17 @@
 Welcome to the iotdwos wiki!
 
-11/28/2016 - Changed the repository name - Internet of Things Distributed Web Operating System (iotdwos)
+01/02/2017 - Internet of Things Operating System (iotos)
 
-This new name better reflects the solution at its core and allows others to leverage it beyond the grand challenge solution where we are targeting 30+ pis. The command line utilities will be changed in an upcoming build.
+mvp4 released, based on 0.0.4 release.  New functions:
 
-See "More_readme.pdf" in file repository for high level information and example commands. Firefox works well, chrome plugin support seems to limit viewing the content, fyi.  
+- Improved doc (see pdf and Readme.MD content in main directory)
+- Support new circuit types with intervals times (e.g. blink using setInterval)
+- Status reporting to a remote web server, cloud instances, etc...
+- Support the Alexa device (tested with echo dot), users can setup an AWS account with Lambda, IoT and control pis via voice.
+- Enable to prepare for Johnny-five support
+
+Video coming soon.
+
+Angular Web UI coming soon, along with curl docs (you can do curl now, just missing docs).
+
+Great IoTing!  Perry 
